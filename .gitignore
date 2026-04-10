@@ -1,0 +1,51 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Отчёты тестов и покрытия
+allure-results/
+allure-report/
+htmlcov/
+.coverage
+.coverage.*
+.pytest_cache/
+.tox/
+
+# Логи
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.iml
+.DS_Store
+
+# Файлы с данными
+*.db
+*.sqlite
+*.sql
+
+# Системные файлы
+Thumbs.db
+desktop.ini
+
+# Файлы с паролями и секретами
+.env
+*.key
+*.pem
+
+# Временные файлы
+*.tmp
+*.temp
+*.cache
+
+# Файлы генераторов данных (если нужно исключить)
+# data.json
+# users_data.json
